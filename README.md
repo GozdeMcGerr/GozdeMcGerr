@@ -1,55 +1,57 @@
-# Hi there, I'm Gozde McGerr! 👋
+# Hi, I'm Gozde McGerr 👋
 
-Welcome to my GitHub profile! From **insights to impact**, I thrive on uncovering patterns, predicting outcomes, and enabling data-driven decisions. My passion lies in transforming raw data into actionable insights that help organizations thrive. 🚀
+I'm a Clinical Data Analyst passionate about transforming healthcare data into meaningful insights that support better decision-making, service improvement, and digital transformation.
 
----
+My work combines analytics, business intelligence, data governance, and responsible AI to help organisations make the most of their data. I enjoy solving complex data challenges, automating reporting processes, and turning information into clear, actionable insight.
 
-## About Me 🌟
+## 🌱 What I Do
 
-The **transformative power of data** has always captivated me. My journey into data analytics started during my academic studies, where I fell in love with both qualitative and quantitative analysis. Since then, I have developed a deep passion for data-backed decision-making to enhance business performance and efficiency.
+- Analyse and interpret healthcare data to support operational and strategic decision-making
+- Develop interactive dashboards and reports using Power BI
+- Automate reporting and data workflows using R and SQL
+- Support data quality, governance, and information management initiatives
+- Explore practical applications of AI and Microsoft Copilot in healthcare settings
+- Communicate insights effectively to both technical and non-technical audiences
 
-### My Highlights:
+## 🛠️ Tools & Technologies
 
-- **Advanced Data Analytics**: Skilled in Python for identifying trends and patterns that drive actionable insights.
-- **Insight Extraction**: Leveraging Python and R to provide data-driven recommendations for strategic decisions.
-- **Data Visualization**: Proficient in creating impactful visualizations using Tableau and Power BI to guide decision-making.
-- **Stakeholder Communication**: Expertise in presenting findings and actionable insights to diverse audiences.
+**Analytics & Data**
+- Power BI
+- R
+- SQL
+- Python
+- Excel
 
----
+**Data & Governance**
+- Data Quality
+- Data Governance
+- Business Intelligence
+- Reporting Automation
+- Healthcare Analytics
 
-## Tools & Technologies 🛠️
+**AI & Digital**
+- Microsoft 365 Copilot
+- Responsible AI
+- Digital Transformation
 
-- **Programming & Data Tools**: Python, SQL, R, Excel
-- **Visualization Tools**: Tableau, Power BI
-- **Analytical Methods**: Predictive Analytics, Machine Learning, and Data Cleaning
+## 🎓 Qualifications & Certifications
 
----
+- Data Analytics (Distinction), London School of Economics
+- Microsoft Certified: Power BI Data Analyst Associate (PL-300)
+- NHS AI Champion
 
-## My Projects 💡
+## 🚀 Current Interests
 
-### 1️⃣ **Student Performance Analysis**
-Analyzed a large dataset to identify factors impacting student success and dropout rates. Utilized **linear regression** and **exploratory data analysis**, resulting in actionable recommendations for improving student retention.
+- Healthcare Analytics
+- Business Intelligence
+- Data Governance
+- Responsible AI
+- Data Science
+- Digital Transformation
+- Microsoft Copilot
 
-### 2️⃣ **NHS Staff Utilization**
-Optimized staffing during the pandemic using predictive modeling and data visualization, leading to reduced missed appointments and improved operational efficiency.
+## 🏃 Outside of Work
 
-### 3️⃣ **Gaming Industry Insights**
-Conducted **customer loyalty** analysis using RFM modeling to enhance engagement strategies for a gaming leader, boosting sales and customer satisfaction.
+When I'm not working with data, you'll usually find me running, swimming, learning about AI, or exploring new ways technology can improve healthcare services.
 
----
-
-## My Journey 🚀
-
-Having earned a distinction in the **Data Analytics Programme at the London School of Economics (LSE)** and completed the **Data Analyst Accelerator Skills Bootcamp**, I am now advancing my expertise by mastering Python through the **Data Science Bootcamp at HyperionDev**.
-
----
-
-## Fun Facts 🎨
-
-When I’m not working with data, I enjoy swimming, running, and exploring art. 🎨🌊
-
----
-
-> "Data powers it all — from insights to impactful business decisions."
-
-Thank you for visiting my profile! Feel free to explore my repositories and projects. Let’s make data work wonders together! �
+> "Turning data into insights, and insights into action."
