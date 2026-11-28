@@ -50,6 +50,17 @@ My work combines analytics, business intelligence, data governance, and responsi
 - Digital Transformation
 - Microsoft Copilot
 
+## 📊 Featured Projects
+
+### 🐢 [Turtle Games: Predictive Analytics](https://github.com/GozdeMcGerr/turtle-games-predictive-analytics)
+Predictive analytics project using Python and R to explore customer behaviour and develop data-driven insights.
+
+### 🏥 [NHS Staffing & Resource Utilisation](https://github.com/GozdeMcGerr/NHS-staffing-resource-utilisation)
+Analysis of NHS workforce and resource utilisation data, focusing on staffing patterns, capacity and operational insights.
+
+### 🏥 [Healthcare Incident Analysis](https://github.com/GozdeMcGerr/healthcare-incident-analysis)
+Healthcare data analysis exploring incident patterns
+
 ## 🏃 Outside of Work
 
 When I'm not working with data, you'll usually find me running, swimming, learning about AI, or exploring new ways technology can improve healthcare services.
