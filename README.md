@@ -58,6 +58,12 @@ Predictive analytics project using Python and R to explore customer behaviour an
 ### 🏥 [NHS Staffing & Resource Utilisation](https://github.com/GozdeMcGerr/NHS-staffing-resource-utilisation)
 Analysis of NHS workforce and resource utilisation data, focusing on staffing patterns, capacity and operational insights.
 
+### 🛒 [2Market Business Analytics](https://github.com/GozdeMcGerr/2market-business-analytics)
+Customer segmentation, sales and marketing analysis using Excel, SQL and Tableau.
+
+### 🚚 [Sales & Shipping Analysis](https://github.com/GozdeMcGerr/sales-shipping-analysis)
+Interactive analysis of sales performance, 4.
+
 ### 🏥 [Healthcare Incident Analysis](https://github.com/GozdeMcGerr/healthcare-incident-analysis)
 Healthcare data analysis exploring incident patterns
 
