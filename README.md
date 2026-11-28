@@ -62,10 +62,10 @@ Analysis of NHS workforce and resource utilisation data, focusing on staffing pa
 Customer segmentation, sales and marketing analysis using Excel, SQL and Tableau.
 
 ### 🚚 [Sales & Shipping Analysis](https://github.com/GozdeMcGerr/sales-shipping-analysis)
-Interactive analysis of sales performance, 4.
+Interactive analysis of sales performance, customer behaviour and shipping efficiency from 2021 to 2024.
 
 ### 🏥 [Healthcare Incident Analysis](https://github.com/GozdeMcGerr/healthcare-incident-analysis)
-Healthcare data analysis exploring incident patterns
+Healthcare data analysis exploring incident patterns and trends to support patient safety and service improvement.
 
 ## 🏃 Outside of Work
 
