@@ -67,6 +67,9 @@ Interactive analysis of sales performance, customer behaviour and shipping effic
 ### 🏥 [Healthcare Incident Analysis](https://github.com/GozdeMcGerr/healthcare-incident-analysis)
 Healthcare data analysis exploring incident patterns and trends to support patient safety and service improvement.
 
+### 🔋 [EVivax: Portable Battery for Electric Vehicles](https://github.com/GozdeMcGerr/evivax-power-bi-analysis)
+Team-based Power BI analysis of EV survey data, customer needs, pricing and target markets for a portable electric vehicle battery concept.
+
 ## 🏃 Outside of Work
 
 When I'm not working with data, you'll usually find me running, swimming, learning about AI, or exploring new ways technology can improve healthcare services.
